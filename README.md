@@ -22,40 +22,109 @@ O sistema disponibiliza funcionalidades para o gerenciamento da rotina da clíni
 ## Funcionalidades
 
 - **Autenticação e controle de acesso**
-  - Login com dois perfis: `Dentista` e `Secretária`.
-  - Controle de permissões conforme o perfil do usuário.
+  - Login com dois perfis: `Dentista` (`tipo = 1`) e `Secretária` (`tipo = 2`).
+  - Controle de permissões e exibição dinâmica de menus conforme o perfil autenticado.
 
-- **Gestão de filiais**
-  - Cadastro e gerenciamento das unidades da clínica.
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/01-login.png" alt="Tela de login e controle de acesso" width="800">
+  </details>
 
-- **Gestão de pacientes**
-  - Cadastro de pacientes com CPF, telefone, data de nascimento e observações médicas.
-  - Consulta ao histórico de agendamentos e planos de tratamento.
-
-- **Agendamentos**
+- **Dashboard**
+  - Visão personalizada conforme o perfil autenticado (`Dentista` ou `Secretária`).
+  - **Dashboard do Dentista:** visão gerencial consolidada com indicadores gerais das filiais, acompanhamento clínico, agenda e métricas operacionais.
+    <details>
+    <summary>Ver captura de tela</summary>
+    <br>
+    <img src="docs/screenshots/02a-dashboard-dentista.png" alt="Tela do Dashboard do Dentista" width="800">
+    </details>
+  - **Dashboard da Secretária:** visão operacional focada na rotina de recepção, confirmações do dia e agendamentos da filial vinculada.
+    <details>
+    <summary>Ver captura de tela</summary>
+    <br>
+    <img src="docs/screenshots/02b-dashboard-secretaria.png" alt="Tela do Dashboard da Secretária" width="800">
+    </details>
+    
+- **Agenda**
   - Criação, edição, cancelamento e acompanhamento de consultas.
-  - Verificação de disponibilidade de horários.
+  - Verificação automática de disponibilidade de horários por filial.
   - Visualização da agenda nos formatos mensal, semanal e diário.
 
-- **Planos de tratamento**
-  - Cadastro de planos por paciente.
-  - Controle dos serviços planejados e realizados.
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/03-agenda.png" alt="Tela da Agenda de consultas" width="800">
+  </details>
 
-- **Serviços**
-  - Cadastro e gerenciamento dos serviços oferecidos pela clínica.
+- **Pacientes**
+  - Cadastro de pacientes com CPF, telefone, data de nascimento e observações médicas.
+  - Consulta ao histórico completo de agendamentos e atendimentos.
+
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/04-pacientes.png" alt="Tela de gestão de pacientes" width="800">
+  </details>
+
+- **Planos de tratamento** *(vinculado ao módulo de Pacientes)*
+  - Cadastro e acompanhamento de planos de tratamento individualizados por paciente.
+  - Controle dos serviços planejados, vinculados a agendamentos e realizados.
+
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/05-plano-tratamento.png" alt="Tela de planos de tratamento do paciente" width="800">
+  </details>
 
 - **Relatórios**
-  - Geração de relatórios gerenciais em PDF.
+  - Geração de relatórios gerenciais e operacionais em PDF para apoio à tomada de decisão.
 
-- **Gestão de secretárias**
-  - Cadastro e gerenciamento de contas de secretárias pelo dentista.
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/06-relatorios.png" alt="Tela de geração de relatórios em PDF" width="800">
+  </details>
+
+- **Serviços** *(exclusivo Dentista)*
+  - Cadastro e gerenciamento do catálogo de procedimentos odontológicos oferecidos e seus vínculos por filial.
+
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/07-servicos.png" alt="Tela de gestão de serviços" width="800">
+  </details>
+
+- **Filiais** *(exclusivo Dentista)*
+  - Cadastro e gerenciamento das unidades da clínica e regras de funcionamento de agenda.
+
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/08-filiais.png" alt="Tela de gestão de filiais" width="800">
+  </details>
+
+- **Secretárias** *(exclusivo Dentista)*
+  - Cadastro e gerenciamento das contas de secretárias vinculadas às unidades da clínica.
+
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/09-secretarias.png" alt="Tela de gestão de secretárias" width="800">
+  </details>
 
 - **Chatbot integrado ao WhatsApp**
   - Cadastro de pacientes diretamente pelo WhatsApp.
-  - Agendamento de consultas com seleção de filial, data e horário.
+  - Agendamento de consultas com seleção de filial, data e horário disponíveis.
   - Consulta aos agendamentos cadastrados.
   - Cancelamento e remarcação de consultas, respeitando a antecedência mínima de 48 horas.
-  - Encaminhamento do atendimento para a clínica quando solicitado pelo paciente.
+  - Encaminhamento do atendimento para a equipe da clínica quando solicitado pelo paciente.
+
+  <details>
+  <summary>Ver captura de tela</summary>
+  <br>
+  <img src="docs/screenshots/10-chatbot-whatsapp.png" alt="Fluxo de atendimento no chatbot do WhatsApp" width="380">
+  </details>
 
 ## Tecnologias utilizadas
 
